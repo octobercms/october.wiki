@@ -1,4 +1,4 @@
-# Welcome to the October CMS Wiki Section
+# Welcome to the OctoberCMS Wiki
 
 ## Overview
 
