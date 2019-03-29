@@ -1,4 +1,4 @@
-**Documentations**: [octobercms.com/docs](https://octobercms.com/docs)
+**Documentation**: [octobercms.com/docs](https://octobercms.com/docs)
 
 **Forum**: [octobercms.com/forum](https://octobercms.com/forum)
 
