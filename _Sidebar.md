@@ -1,5 +1,7 @@
-**Forum**: [http://octobercms.com/forum](http://octobercms.com/forum)
+**Documentations**: [octobercms.com/docs](https://octobercms.com/docs)
 
-**IRC**: #october on Freenode or [http://octobercms.com/chat](http://octobercms.com/chat)
+**Forum**: [octobercms.com/forum](https://octobercms.com/forum)
 
-**Slack**: [https://octobercms-slack.herokuapp.com/](https://octobercms-slack.herokuapp.com/)
+**Slack**: [octobercms-slack.herokuapp.com/](https://octobercms-slack.herokuapp.com/)
+
+**IRC**: #october on Freenode or [octobercms.com/chat](https://octobercms.com/chat)
