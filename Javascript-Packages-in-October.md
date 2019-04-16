@@ -41,3 +41,9 @@ Using Build "**src concatenated but not minified version**", which can be found 
 October also uses a custom theme (there is no update for this file), found here: https://github.com/octobercms/october/blob/master/modules/backend/formwidgets/codeeditor/assets/vendor/ace/snippets/php-inline.js
 
 Used the[ src-noconflict](https://github.com/ajaxorg/ace-builds/tree/master/src-noconflict) which uses ace.require instead of require.
+
+### Moments.js
+
+**Note**: `moment.js` if I remember correctly there was an issue with the `ar` lang pack and we switched it over to `ar-ly.js` as per issue: https://github.com/octobercms/october/issues/3808
+
+Also moments we use TimeZone as well as per: https://github.com/octobercms/october/pull/3960
