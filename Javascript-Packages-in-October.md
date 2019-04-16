@@ -1,0 +1,43 @@
+# List of Update Information for Future Ref / Updating
+
+## Core Files
+
+| JS Library Name | URI Location | Update Location | Version Number | Last Update Date |
+|---|---|---|---|---|
+| jQuery | See Github PR: https://github.com/octobercms/october/pull/4259 | https://github.com/jquery/jquery/releases | 3.4.0 | April 2019 |
+| jQuery Migrate | See Github PR: https://github.com/octobercms/october/pull/3886 | https://github.com/jquery/jquery-migrate/releases | 3.0.1 | Nov 2018 |
+
+## Library Files
+
+| JS Library Name | URI Location | Version Number | Update Location | Last Update Date |
+|---|---|---|---|---|
+| Modernizr | https://github.com/octobercms/october/tree/master/modules/system/assets/ui/vendor/modernizr | 3.6.0 | https://github.com/Modernizr/Modernizr/releases | Nov 2018 |
+| moment.js | https://github.com/octobercms/october/tree/master/modules/system/assets/ui/vendor/moment | 2.22.2 | https://github.com/moment/moment/releases | Nov 2018 |
+| moment-timezone | https://github.com/octobercms/october/tree/master/modules/system/assets/ui/vendor/moment | 0.5.23 | https://github.com/moment/moment-timezone/releases | Nov 2018 |
+| Raphaël | https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/raphael/raphael.js | 2.2.7 | https://github.com/DmitryBaranovskiy/raphael/releases | Nov 12, 2016 |
+| Eve | https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/raphael/raphael.js | 0.5.4 | https://github.com/adobe-webplatform/eve/releases | Nov 12, 2016 |
+| Ace Editor | https://github.com/octobercms/october/tree/master/modules/backend/formwidgets/codeeditor/assets/vendor/ace | Package 21.11.18 master v1.4.2 | https://github.com/ajaxorg/ace-builds/tree/master/src | Nov 20, 2018 |
+| Isotope | https://github.com/octobercms/october/tree/master/modules/backend/widgets/reportcontainer/assets/vendor/isotope | 3.0.6 | https://github.com/metafizzy/isotope/releases | Apr 6, 2018 |
+| emmet.js | https://github.com/octobercms/october/blob/master/modules/backend/formwidgets/codeeditor/assets/vendor/emmet | * see below | https://github.com/emmetio/emmet/releases | After 2017 |
+
+
+## Notes
+
+### emmet.js
+
+```
+/*! This file has been taken from the ace editor Everything under the kitchen sink build
+ *  which can be found at the following location: https://cloud9ide.github.io/emmet-core/emmet.js
+ *  Could not find a version number but this version is after 2017 for future reference
+ */
+```
+
+### Ace Editor
+
+It needs to use RequireJS JavaScript library - either use an ace build or include RequireJS in your page.
+
+Using Build "**src concatenated but not minified version**", which can be found here: https://github.com/ajaxorg/ace-builds/tree/master/src
+
+October also uses a custom theme (there is no update for this file), found here: https://github.com/octobercms/october/blob/master/modules/backend/formwidgets/codeeditor/assets/vendor/ace/snippets/php-inline.js
+
+Used the[ src-noconflict](https://github.com/ajaxorg/ace-builds/tree/master/src-noconflict) which uses ace.require instead of require.
