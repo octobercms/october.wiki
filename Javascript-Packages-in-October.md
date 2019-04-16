@@ -14,7 +14,7 @@
 | Modernizr | [view](https://github.com/octobercms/october/tree/master/modules/system/assets/ui/vendor/modernizr) | 3.6.0 | https://github.com/Modernizr/Modernizr/releases | Nov 2018 |
 | moment.js | [view](https://github.com/octobercms/october/tree/master/modules/system/assets/ui/vendor/moment) | 2.22.2 | https://github.com/moment/moment/releases | Nov 2018 |
 | moment-timezone | [view](https://github.com/octobercms/october/tree/master/modules/system/assets/ui/vendor/moment) | 0.5.23 | https://github.com/moment/moment-timezone/releases | Nov 2018 |
-| Raphaël | [view](https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/raphael/raphael.js) | 2.2.7 | https://github.com/DmitryBaranovskiy/raphael/releases | Nov 12, 2016 |
+| Raphaël | [view](https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/raphael/raphael.js) | 2.2.8 | https://github.com/DmitryBaranovskiy/raphael/releases | Mar 23, 2019 |
 | Eve | [view](https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/raphael/raphael.js) | 0.5.4 | https://github.com/adobe-webplatform/eve/releases | Nov 12, 2016 |
 | Ace Editor | [view](https://github.com/octobercms/october/tree/master/modules/backend/formwidgets/codeeditor/assets/vendor/ace) | Package 21.11.18 master v1.4.2 | https://github.com/ajaxorg/ace-builds/tree/master/src | Nov 20, 2018 |
 | Isotope | [view](https://github.com/octobercms/october/tree/master/modules/backend/widgets/reportcontainer/assets/vendor/isotope) | 3.0.6 | https://github.com/metafizzy/isotope/releases | Apr 6, 2018 |
