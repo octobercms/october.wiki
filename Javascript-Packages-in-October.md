@@ -47,3 +47,12 @@ Used the[ src-noconflict](https://github.com/ajaxorg/ace-builds/tree/master/src-
 **Note**: `moment.js` if I remember correctly there was an issue with the `ar` lang pack and we switched it over to `ar-ly.js` as per issue: https://github.com/octobercms/october/issues/3808
 
 Also moments we use TimeZone as well as per: https://github.com/octobercms/october/pull/3960
+
+### Raphaël
+
+From V2.2.8 onwards they changed the structure of Raphaël and Eve as the following:
+
+- raphael.min.js (includes eve and it's minified)
+- raphael.js (includes eve and it's not minified)
+- raphael.no-deps.js (doesn't include eve it's not minified)
+- raphael.no-deps.min.js (doesn't include eve it's minified)
