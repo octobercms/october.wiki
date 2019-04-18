@@ -56,3 +56,9 @@ From V2.2.8 onwards they changed the structure of Raphaël and Eve as the follow
 - raphael.js (includes eve and it's not minified)
 - raphael.no-deps.js (doesn't include eve it's not minified)
 - raphael.no-deps.min.js (doesn't include eve it's minified)
+
+### Modernizr
+
+We are using the custom URI for builds:
+
+https://modernizr.com/download/?-applicationcache-audio-backgroundsize-borderimage-borderradius-boxshadow-canvas-canvastext-cssanimations-csscolumns-cssgradients-cssreflections-csstransforms-csstransforms3d-csstransitions-flexbox-flexboxlegacy-fontface-forcetouch-generatedcontent-geolocation-hashchange-history-hsla-indexeddb-inlinesvg-input-inputtypes-localstorage-multiplebgs-opacity-postmessage-rgba-sessionstorage-smil-svg-svgclippaths-textshadow-touchevents-video-webgl-websockets-websqldatabase-webworkers-domprefixes-hasevent-mq-prefixes-setclasses-shiv-testallprops-testprop-teststyles
