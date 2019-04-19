@@ -57,7 +57,7 @@ From V2.2.8 onwards they changed the structure of Raphaël and Eve as the follow
 - raphael.no-deps.js (doesn't include eve it's not minified)
 - raphael.no-deps.min.js (doesn't include eve it's minified)
 
-We have decided to stay with V2.2.7 due to the build being unreadable because of wepack to run some Compatibility with October CMS. See here: https://github.com/octobercms/october/pull/4263
+We have decided to stay with V2.2.7 due to the build being unreadable because of webpack to run some Compatibility with October CMS. See here: https://github.com/octobercms/october/pull/4263
 
 ### Moderizr
 
