@@ -19,6 +19,8 @@
 | Ace Editor | https://github.com/octobercms/october/tree/master/modules/backend/formwidgets/codeeditor/assets/vendor/ace | Package 21.11.18 master v1.4.2 | https://github.com/ajaxorg/ace-builds/tree/master/src | Nov 20, 2018 |
 | Isotope | https://github.com/octobercms/october/tree/master/modules/backend/widgets/reportcontainer/assets/vendor/isotope | 3.0.6 | https://github.com/metafizzy/isotope/releases | Apr 6, 2018 |
 | emmet.js | https://github.com/octobercms/october/blob/master/modules/backend/formwidgets/codeeditor/assets/vendor/emmet | * see below | https://github.com/emmetio/emmet/releases | After 2017 |
+| dropzone.js | https://github.com/octobercms/october/blob/master/modules/backend/assets/vendor/dropzone | 5.5.1 | * see below | Latest as of 2019 |
+
 
 
 ## Notes
@@ -64,3 +66,11 @@ We have decided to stay with V2.2.7 due to the build being unreadable because of
 We are using the custom URI for builds:
 
 https://modernizr.com/download/?-applicationcache-audio-backgroundsize-borderimage-borderradius-boxshadow-canvas-canvastext-cssanimations-csscolumns-cssgradients-cssreflections-csstransforms-csstransforms3d-csstransitions-flexbox-flexboxlegacy-fontface-forcetouch-generatedcontent-geolocation-hashchange-history-hsla-indexeddb-inlinesvg-input-inputtypes-localstorage-multiplebgs-opacity-postmessage-rgba-sessionstorage-smil-svg-svgclippaths-textshadow-touchevents-video-webgl-websockets-websqldatabase-webworkers-domprefixes-hasevent-mq-prefixes-setclasses-shiv-testallprops-testprop-teststyles
+
+### DropZone
+
+Can't find a direct github Release list for dropzone.js instead the following web pages have the download files:
+
+- https://www.dropzonejs.com
+- https://cdnjs.com/libraries/dropzone
+- https://www.jsdelivr.com/package/npm/dropzone
