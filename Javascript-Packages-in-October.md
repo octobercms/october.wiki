@@ -73,3 +73,7 @@ Can't find a direct github Release list for dropzone.js instead the following we
 - https://www.dropzonejs.com
 - https://cdnjs.com/libraries/dropzone
 - https://www.jsdelivr.com/package/npm/dropzone
+
+### jCrop
+
+V0.9.15 onwards requires `jquery.color.js` to make things easier I have combined `jquery.color.js` and `jcrop` into a single file. The CSS min file is the non-minified version for testing.
