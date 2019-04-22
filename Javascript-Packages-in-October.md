@@ -11,18 +11,23 @@
 
 | JS Library Name | URI Location | Version Number | Update Location | Last Update Date |
 |---|---|---|---|---|
-| Modernizr | https://github.com/octobercms/october/tree/master/modules/system/assets/ui/vendor/modernizr | 3.6.0 | https://github.com/Modernizr/Modernizr/releases | Nov 2018 |
-| moment.js | https://github.com/octobercms/october/tree/master/modules/system/assets/ui/vendor/moment | 2.22.2 | https://github.com/moment/moment/releases | Nov 2018 |
-| moment-timezone | https://github.com/octobercms/october/tree/master/modules/system/assets/ui/vendor/moment | 0.5.23 | https://github.com/moment/moment-timezone/releases | Nov 2018 |
+| Modernizr | https://github.com/octobercms/october/tree/develop/modules/system/assets/ui/vendor/modernizr | 3.6.0 | https://github.com/Modernizr/Modernizr/releases | Nov 2018 |
+| moment.js | https://github.com/octobercms/october/tree/develop/modules/system/assets/ui/vendor/moment | 2.22.2 | https://github.com/moment/moment/releases | Nov 2018 |
+| moment-timezone | https://github.com/octobercms/october/tree/develop/modules/system/assets/ui/vendor/moment | 0.5.23 | https://github.com/moment/moment-timezone/releases | Nov 2018 |
 | Raphaël | https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/raphael/raphael.js | 2.2.7 | https://github.com/DmitryBaranovskiy/raphael/releases | Nov 12, 2016 |
 | Eve | https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/raphael/raphael.js | 0.5.4 | https://github.com/adobe-webplatform/eve/releases | Nov 12, 2016 |
-| Ace Editor | https://github.com/octobercms/october/tree/master/modules/backend/formwidgets/codeeditor/assets/vendor/ace | Package 21.11.18 master v1.4.2 | https://github.com/ajaxorg/ace-builds/tree/master/src | Nov 20, 2018 |
-| Isotope | https://github.com/octobercms/october/tree/master/modules/backend/widgets/reportcontainer/assets/vendor/isotope | 3.0.6 | https://github.com/metafizzy/isotope/releases | Apr 6, 2018 |
+| Ace Editor | https://github.com/octobercms/october/tree/develop/modules/backend/formwidgets/codeeditor/assets/vendor/ace | Package 21.11.18 master v1.4.2 | https://github.com/ajaxorg/ace-builds/tree/master/src | Nov 20, 2018 |
+| Isotope | https://github.com/octobercms/october/tree/develop/modules/backend/widgets/reportcontainer/assets/vendor/isotope | 3.0.6 | https://github.com/metafizzy/isotope/releases | Apr 6, 2018 |
 | emmet.js | https://github.com/octobercms/october/blob/master/modules/backend/formwidgets/codeeditor/assets/vendor/emmet | * see below | https://github.com/emmetio/emmet/releases | After 2017 |
 | dropzone.js | https://github.com/octobercms/october/blob/master/modules/backend/assets/vendor/dropzone | 5.5.1 | * see below | Latest as of 2019 |
-| jCrop | https://github.com/octobercms/october/tree/master/modules/backend/assets/vendor/jcrop | 0.9.15 | https://github.com/tapmodo/Jcrop/releases | Aug 20, 2018 |
+| jCrop | https://github.com/octobercms/october/tree/develop/modules/backend/assets/vendor/jcrop | 0.9.15 | https://github.com/tapmodo/Jcrop/releases | Aug 20, 2018 |
+| Froala | https://github.com/octobercms/october/tree/develop/modules/backend/formwidgets/richeditor/assets/vendor | 2.9.3 | https://www.froala.com/wysiwyg-editor | Feb 13, 2019 |
 
 ## Notes
+
+### Use the correct Branch to Check Updates
+
+Please note the `developer` branch may have newer updates than the `master` branch when checking the current version numbers of the vendor files.
 
 ### emmet.js
 
