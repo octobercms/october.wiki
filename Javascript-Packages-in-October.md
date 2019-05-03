@@ -4,7 +4,7 @@
 
 | JS Library Name | URI Location | Update Location | Version Number | Last Update Date |
 |---|---|---|---|---|
-| jQuery | See Github PR: https://github.com/octobercms/october/pull/4259 | https://github.com/jquery/jquery/releases | 3.4.0 | April 2019 |
+| jQuery | See Github PR: https://github.com/octobercms/october/pull/4259 | https://github.com/jquery/jquery/releases | 3.4.1 | May 1, 2019 |
 | jQuery Migrate | See Github PR: https://github.com/octobercms/october/pull/3886 | https://github.com/jquery/jquery-migrate/releases | 3.0.1 | Nov 2018 |
 
 ## Library Files
