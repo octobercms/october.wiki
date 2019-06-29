@@ -4,8 +4,8 @@
 
 | JS Library Name | URI Location | Update Location | Version Number | Last Update Date |
 |---|---|---|---|---|
-| jQuery | See Github PR: https://github.com/octobercms/october/pull/4259 | https://github.com/jquery/jquery/releases | 3.4.1 | May 1, 2019 |
-| jQuery Migrate | See Github PR: https://github.com/octobercms/october/pull/3886 | https://github.com/jquery/jquery-migrate/releases | 3.0.1 | Nov 2018 |
+| jQuery | See Github PR: https://github.com/octobercms/october/pull/4317 | https://github.com/jquery/jquery/releases | 3.4.1 | May 1, 2019 |
+| jQuery Migrate | See Github PR: https://github.com/octobercms/october/pull/3886 | https://github.com/jquery/jquery-migrate/releases | 3.1.0 | Nov 2018 |
 
 ## Library Files
 
@@ -28,6 +28,10 @@
 ### Use the correct Branch to Check Updates
 
 Please note the `developer` branch may have newer updates than the `master` branch when checking the current version numbers of the vendor files.
+
+### jQuery Migrate
+
+Please see here for any jQuery Migrate warnings and code updates: https://github.com/jquery/jquery-migrate/blob/master/warnings.md
 
 ### emmet.js
 
@@ -82,3 +86,43 @@ Can't find a direct github Release list for dropzone.js instead the following we
 ### jCrop
 
 V0.9.15 onwards requires `jquery.color.js` to make things easier I have combined `jquery.color.js` and `jcrop` into a single file. The CSS min file is the non-minified version for testing.
+
+## Polyfills
+
+### Polyfill for `:focus-visible`
+
+Based on the proposed CSS `:focus-visible` pseudo-selector, this prototype adds a `focus-visible` class to the focused element, in situations in which the `:focus-visible` pseudo-selector should match.
+
+Polyfill Location: https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/focus-visible/focus-visible.js
+
+Github Repo: https://github.com/WICG/focus-visible
+
+### Polyfill for keyboardevent.key
+
+Most major browsers now support `event.key`, however Edge has a bug issue here: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/11509049/ and IE11 doesn't support `event.key`. This polyfill fixes the Edge bug and also allows Browsers that do not support `evcent.key` to work properly.
+
+Polyfill Location: https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/keyboardevent-key-polyfill/index.js
+
+Github Repo: https://github.com/cvan/keyboardevent-key-polyfill
+
+### Deprecated code warnings in October CMS
+
+Doing some research I have come to a small conclusion of the following results:
+
+1. Vanilla Javascript `event.keyCode` is deprecated, see here: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/keycode
+
+2. jQuery `event.keyCode` is deprecated, see here: https://github.com/jquery/jquery/issues/2667
+
+3. Vanilla Javascript `event.charCode` is deprecated, see here: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/charCode
+
+4. jQuery `event.charCode` is deprecated, see here: https://github.com/jquery/jquery/issues/2667
+
+5. Vanilla Javascript `event.which` is deprecated, see here: https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/which
+
+6. jQuery `event.which` is deprecated, see here: https://github.com/jquery/api.jquery.com/issues/821
+
+Therefore you should switch to using: `KeyboardEvent.key`
+
+Browser Support: https://caniuse.com/#feat=keyboardevent-key
+
+W3c Spec: https://www.w3.org/TR/uievents/#dom-keyboardevent-key
