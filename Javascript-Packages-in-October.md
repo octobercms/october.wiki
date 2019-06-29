@@ -91,6 +91,10 @@ V0.9.15 onwards requires `jquery.color.js` to make things easier I have combined
 
 ### Polyfill for `:focus-visible`
 
+| Installed Version Number | Github Release Page |
+|---|---|
+| V5.0.0 | https://github.com/WICG/focus-visible/releases |
+
 Based on the proposed CSS `:focus-visible` pseudo-selector, this prototype adds a `focus-visible` class to the focused element, in situations in which the `:focus-visible` pseudo-selector should match.
 
 Polyfill Location: https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/focus-visible/focus-visible.js
@@ -98,6 +102,10 @@ Polyfill Location: https://github.com/octobercms/october/blob/master/modules/sys
 Github Repo: https://github.com/WICG/focus-visible
 
 ### Polyfill for keyboardevent.key
+
+| Installed Version Number | Github Release Page |
+|---|---|
+| V1.1.0 | https://github.com/cvan/keyboardevent-key-polyfill/releases |
 
 Most major browsers now support `event.key`, however Edge has a bug issue here: https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/11509049/ and IE11 doesn't support `event.key`. This polyfill fixes the Edge bug and also allows Browsers that do not support `evcent.key` to work properly.
 
