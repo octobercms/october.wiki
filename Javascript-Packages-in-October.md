@@ -5,6 +5,7 @@
 | JS Library Name | URI Location | Update Location | Version Number | Last Update Date |
 |---|---|---|---|---|
 | jQuery | See Github PR: https://github.com/octobercms/october/pull/4461 | https://github.com/jquery/jquery/releases | 3.4.1 | May 1, 2019 |
+| jQuery October CMS Doc's | See Github PR: https://github.com/octobercms/docs/pull/390 |
 | jQuery Migrate | See Github PR: https://github.com/octobercms/october/pull/4461 | https://github.com/jquery/jquery-migrate/releases | 3.1.0 | June 8, 2019 |
 
 When updating the jQuery, you need to update the doc's version number as well, see here: https://octobercms.com/docs/markup/filter-theme#combiner-aliases
