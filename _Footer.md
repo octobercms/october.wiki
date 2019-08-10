@@ -1,0 +1,1 @@
+![](https://d2f5cg397c40hu.cloudfront.net/website-static-files/images/october-color-logo-v1.svg)
