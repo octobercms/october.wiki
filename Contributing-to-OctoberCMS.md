@@ -1,5 +1,3 @@
-# Contributing to OctoberCMS
-
 Thank you for your interest in contributing to the OctoberCMS project!
 
 ## Reporting an issue with OctoberCMS
