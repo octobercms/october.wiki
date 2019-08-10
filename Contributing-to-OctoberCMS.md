@@ -18,8 +18,6 @@ We work hard to process bugs that are reported, to assist with this please ensur
 
 ![](https://github.com/ayumihamsaki/october-images/blob/master/block2.png)
 
->**NOTE:** Screenshots and GIFs are very helpful in visuallizing what exactly is going wrong
-
 #### Here's how to report an issue on GitHub
 
 1. **Register for an account on [GitHub](https://github.com),** if you don't already have one.
