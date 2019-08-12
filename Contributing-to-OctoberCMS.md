@@ -4,7 +4,7 @@ Thank you for your interest in contributing to the OctoberCMS project!
 
 **Please don't use the main GitHub for reporting issues with plugins.** If you have found a bug in a plugin, the best place to report it is with the [plugin author](https://octobercms.com/plugins).
 
->**NOTE**: If you're reporting an issue that you intend to fix yourself, you can skip the Issue step and just submit a Pull Request that fixes the issue (along with a detailed description of the original problem) instead.
+>**NOTE**: _**If you're reporting an issue that you intend to fix yourself, you can skip the Issue step and just submit a Pull Request that fixes the issue (along with a detailed description of the original problem) instead.**_
 
 We work hard to process bugs that are reported, to assist with this please ensure the following details are always included:
 
@@ -16,7 +16,7 @@ We work hard to process bugs that are reported, to assist with this please ensur
 
 - **Actual behavior**: What is the actual result on running above steps i.e. the bug behavior - **include any error messages**.
 
->**NOTE:** Screenshots and GIFs are very helpful in visuallizing what exactly is going wrong
+>**NOTE:** _**Screenshots and GIFs are very helpful in visuallizing what exactly is going wrong.**_
 
 #### Here's how to report an issue on GitHub
 
