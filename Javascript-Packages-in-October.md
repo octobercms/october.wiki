@@ -29,6 +29,7 @@ When updating the jQuery, you need to update the doc's version number as well, s
 | Froala | https://github.com/octobercms/october/tree/develop/modules/backend/formwidgets/richeditor/assets/vendor | 2.9.3 | https://www.froala.com/wysiwyg-editor | Feb 13, 2019 |
 | Split.js | https://github.com/octobercms/october/blob/80775e250451ad29eb7039fea35de3811a5a6a88/modules/backend/assets/js/october.dragbar.js | 1.5.11 | https://cdnjs.com/libraries/split.js | Aug 1, 2019 |
 | Spectrum | https://github.com/octobercms/october/blob/develop/modules/backend/formwidgets/colorpicker/assets/vendor/spectrum/spectrum.js | 1.8.0 | https://github.com/bgrins/spectrum/releases | Aug 22, 2016 |
+| jQuery Mouse Wheel Plugin | https://github.com/octobercms/october/blob/develop/modules/system/assets/ui/vendor/mousewheel/mousewheel.js | 3.2.0 | https://github.com/jquery/jquery-mousewheel/releases | Aug 22, 2019 |
 
 ## Notes
 
