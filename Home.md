@@ -27,6 +27,6 @@ The marketplace is maintained and improved on by [@alekseybobkov](https://github
 
 * [@daftspunk](https://github.com/daftspunk) - Samuel Georges - Cofounder and maintainer
 * [@alekseybobkov](https://github.com/alekseybobkov) - Aleksey Bobkov - Cofounder, runs the Marketplace, does the marketing for the project
-* [@luketowers ](https://github.com/luketowers)- Luke Towers - Community Manager and maintainer
+* [@luketowers ](https://github.com/luketowers)- Luke Towers - Community Manager and Lead Maintainer
 * [@w20k](https://github.com/w20k) - Denis Denisov - Maintainer
 * [@bennothommo](https://github.com/bennothommo) - Ben Thomson - Maintainer
