@@ -1,5 +1,3 @@
-# Test Plugin
-
 This is a UI test plugin for OctoberCMS. Extract this archive to `/plugins/october/test` and click on **Playground** in the back-end area. If the backend dashboard is open already, you have to sign out and sign in again for the plugin tables to be created.
 
 The plugin can be downloaded here: https://github.com/octoberrain/test-plugin
