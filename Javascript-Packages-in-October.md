@@ -21,7 +21,7 @@ When updating the jQuery, you need to update the doc's version number as well, s
 | moment-timezone | https://github.com/octobercms/october/tree/develop/modules/system/assets/ui/vendor/moment | 0.5.23 | https://github.com/moment/moment-timezone/releases | Nov 2018 |
 | Raphaël | https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/raphael/raphael.js | 2.2.7 | https://github.com/DmitryBaranovskiy/raphael/releases | Nov 12, 2016 |
 | Eve | https://github.com/octobercms/october/blob/master/modules/system/assets/ui/vendor/raphael/raphael.js | 0.5.4 | https://github.com/adobe-webplatform/eve/releases | Nov 12, 2016 |
-| Ace Editor | https://github.com/octobercms/october/tree/develop/modules/backend/formwidgets/codeeditor/assets/vendor/ace | Package 21.11.18 master v1.4.2 | https://github.com/ajaxorg/ace-builds/tree/master/src | Nov 20, 2018 |
+| Ace Editor | https://github.com/octobercms/october/tree/develop/modules/backend/formwidgets/codeeditor/assets/vendor/ace | 1.4.5 | https://github.com/ajaxorg/ace-builds/releases | Jun 17, 2019 |
 | Isotope | https://github.com/octobercms/october/tree/develop/modules/backend/widgets/reportcontainer/assets/vendor/isotope | 3.0.6 | https://github.com/metafizzy/isotope/releases | Apr 6, 2018 |
 | emmet.js | https://github.com/octobercms/october/blob/master/modules/backend/formwidgets/codeeditor/assets/vendor/emmet | * see below | https://github.com/emmetio/emmet/releases | After 2017 |
 | dropzone.js | https://github.com/octobercms/october/blob/master/modules/backend/assets/vendor/dropzone | 5.5.1 | * see below | Latest as of 2019 |
@@ -41,24 +41,34 @@ Please note the `developer` branch may have newer updates than the `master` bran
 
 Please see here for any jQuery Migrate warnings and code updates: https://github.com/jquery/jquery-migrate/blob/master/warnings.md
 
-### emmet.js
+### Ace Editor and emmet.js
 
+1. October CMS has a custom file in the `snippets` folder called `php-inline.js` and can be found here:
+
+```html
+https://github.com/octobercms/october/blob/master/modules/backend/formwidgets/codeeditor/assets/vendor/ace/snippets/php-inline.js
 ```
-/*! This file has been taken from the ace editor Everything under the kitchen sink build
- *  which can be found at the following location: https://cloud9ide.github.io/emmet-core/emmet.js
- *  Could not find a version number but this version is after 2017 for future reference
- */
+
+This file was copied into the newbuild.
+
+2. `Emmet.js` a build version can be found here:
+
+https://github.com/ajaxorg/ace/blob/c3403f1fbdf22cfff2cb1dda584b8e04467cd372/demo/kitchen-sink/demo.js#L540
+
+```html
+https://cloud9ide.github.io/emmet-core/emmet.js
 ```
 
-### Ace Editor
+3. **Ace Editor** builds can be found here:
 
-It needs to use RequireJS JavaScript library - either use an ace build or include RequireJS in your page.
+```html
+https://github.com/ajaxorg/ace-builds/
+https://www.jsdelivr.com/package/npm/ace-builds
+```
 
-Using Build "**src concatenated but not minified version**", which can be found here: https://github.com/ajaxorg/ace-builds/tree/master/src
+We do not use `require.js` so we use this build version:
 
-October also uses a custom theme (there is no update for this file), found here: https://github.com/octobercms/october/blob/master/modules/backend/formwidgets/codeeditor/assets/vendor/ace/snippets/php-inline.js
-
-Used the[ src-noconflict](https://github.com/ajaxorg/ace-builds/tree/master/src-noconflict) which uses ace.require instead of require.
+- `src-noconflict` uses **ace.require** instead of **require**.
 
 ### Moments.js
 
