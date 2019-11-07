@@ -4,6 +4,8 @@
 
 **Slack**: [octobercms-slack.herokuapp.com/](https://octobercms-slack.herokuapp.com/)
 
+**Discord**: [discord.gg/MM3ezTZ](https://discord.gg/MM3ezTZ)
+
 **IRC**: #october on Freenode or [octobercms.com/chat](https://octobercms.com/chat)
 
 **Telegram**: https://t.me/octobercms_rus - Russian speaking community.
