@@ -2,9 +2,7 @@
 
 **Forum**: [octobercms.com/forum](https://octobercms.com/forum)
 
-**Slack**: [octobercms-slack.herokuapp.com/](https://octobercms-slack.herokuapp.com/)
-
-**Discord**: [discord.gg/MM3ezTZ](https://discord.gg/MM3ezTZ)
+**Discord**: [discord.gg/gEKgwSZ](https://discord.gg/gEKgwSZ)
 
 **IRC**: #october on Freenode or [octobercms.com/chat](https://octobercms.com/chat)
 
